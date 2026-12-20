@@ -35,17 +35,16 @@
 
 ### 🎧 音乐
 
-- **平台**：Apple Music / Spotify
+- **平台**：Spotify
 - **类型**：日系流行、欧美流行、Vocaloid
 - **原声**：Galgame / Anime
-- **艺人**：Taylor Swift / Sia / Ellie Goulding / 初音ミク
+- **艺人**：**初音ミク** / Taylor Swift / Sia / Ellie Goulding
 
 ### 🎮 兴趣爱好
 
 - 动画与 Galgame
 - Minecraft 与模组整合
 - AI 绘画
-- Hi-Fi 与耳机
 - 软件定制与系统折腾
 
 ---
