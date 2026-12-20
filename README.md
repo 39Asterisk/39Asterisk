@@ -55,6 +55,6 @@
 
 *KuroUsa(WhiteFlame), Hatsune Miku*
 
-₍ᐢ. .ᐢ₎
+Ciallo～(∠・ω< )⌒★
 
 </div>
