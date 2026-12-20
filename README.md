@@ -51,9 +51,9 @@
 
 <div align="center">
 
-♪ だんご大家族 — 茶太
+♪ [千本桜 (feat. 初音ミク)](https://open.spotify.com/track/38mUTswfszVFQ952r89AP8)
 
-*CLANNAD*
+*KuroUsa(WhiteFlame), Hatsune Miku*
 
 ₍ᐢ. .ᐢ₎
 
