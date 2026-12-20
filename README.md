@@ -6,7 +6,7 @@
 
 叁玖 · Asterisk
 
-「 初次见面，请多关照 」
+「 GNU's Not Unix 」
 
 </div>
 
