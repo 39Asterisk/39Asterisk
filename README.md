@@ -22,7 +22,7 @@
 ### 💻 技术与工具
 
 - **操作系统**
-  - Windows / Fedora Linux / Android
+  - Windows / Android / Linux
 - **软件开发**
   - C / Git / GitHub / Vibe Coding
 - **人工智能**
