@@ -26,7 +26,7 @@
 - **Software Development**
   - C / Git / GitHub / Vibe Coding
 - **Artificial Intelligence**
-  - ChatGPT / Codex / ComfyUI
+  - ChatGPT / Codex / Gemini / Antigravity / ComfyUI
 - **Other Areas of Interest**
   - Networking & Digital Privacy
   - Open Source & Self-Hosting
