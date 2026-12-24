@@ -26,7 +26,7 @@
 - **软件开发**
   - C / Git / GitHub / Vibe Coding
 - **人工智能**
-  - ChatGPT / Codex / ComfyUI
+  - ChatGPT / Codex / Gemini / Antigravity / ComfyUI
 - **其他关注领域**
   - 网络技术与个人隐私
   - 开源软件与自托管服务
