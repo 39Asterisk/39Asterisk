@@ -51,7 +51,7 @@
 
 <div align="center">
 
-♪ [千本桜 (feat. 初音ミク)](https://open.spotify.com/track/38mUTswfszVFQ952r89AP8)
+♪ [千本桜 (feat. 初音ミク)](https://music.163.com/song?id=26096272&uct2=U2FsdGVkX18emFxX9i0nJiBvnfHEO1BQVb8L9xujLfA=)
 
 *KuroUsa(WhiteFlame), Hatsune Miku*
 
