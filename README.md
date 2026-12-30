@@ -35,7 +35,7 @@
 
 ### 🎧 音乐
 
-- **平台**：Spotify
+- **平台**：Spotify / 网易云音乐
 - **类型**：日系流行、欧美流行、Vocaloid
 - **原声**：Galgame / Anime
 - **艺人**：**初音ミク** / Taylor Swift / Sia / Ellie Goulding
