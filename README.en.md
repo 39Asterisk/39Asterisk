@@ -35,7 +35,7 @@
 
 ### 🎧 Music
 
-- **Platform**: Spotify
+- **Platform**: Spotify / NetEase Cloud Music
 - **Genres**: J-Pop, Western Pop, Vocaloid
 - **Soundtracks**: Visual Novels / Anime
 - **Artists**: **Hatsune Miku** / Taylor Swift / Sia / Ellie Goulding
